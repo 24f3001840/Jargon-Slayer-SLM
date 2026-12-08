@@ -29,7 +29,7 @@ bhai 500m poly cotton blue chahiye kal tak
 ### Compute and Base Model
 
 - **Base model:** Qwen2.5-1.5B-Instruct
-- **Model ID:** `Qwen/Qwen2.5-1.5B-Instruct`
+- **Model ID:** 'Qwen/Qwen2.5-1.5B-Instruct'
 - **Licence:** Apache-2.0
 - **Platform:** Google Colab
 - **Hardware used:** NVIDIA Tesla T4 GPU and CPU (used across different notebook sessions and stages)
